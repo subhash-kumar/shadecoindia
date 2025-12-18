@@ -1,0 +1,306 @@
+<?php include '../includes/base_url.php' ?>
+
+
+ <!-- Page Header Start -->
+    <div class="page-header parallaxie">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <!-- Page Header Box Start -->
+                    <div class="page-header-box">
+                        <h1 class="text-anime-style-3" data-cursor="-opaque">Cantilever Shade Structures</h1>
+                        <nav class="wow fadeInUp">
+                            <ol class="breadcrumb">
+                                <li class="breadcrumb-item"><a href="/">home</a></li>
+                                <li class="breadcrumb-item"><a href="<?php echo $basePath; ?>product.php">Featured Product</a></li>
+                                <li class="breadcrumb-item active" aria-current="page">Cantilever Shade Structures</li>
+                            </ol>
+                        </nav>
+                    </div>
+                    <!-- Page Header Box End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+    <!-- Page Service Single Start -->
+    <div class="page-service-single">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <!-- Service Single Content Start -->
+                    <div class="service-single-content">
+                        <!-- Service Single Sidebar Start -->
+                        <div class="service-single-slider">
+                            <div class="swiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <figure class="image-anime">
+                                            <img src="<?php echo $basePath; ?>images/featured-product/inner-img/cantilever-shade-structures-shadeco.webp"
+                                                alt="ShadeCo cantilever shade structure, a stylish and durable tensile canopy providing custom shade for commercial, residential, or public outdoor spaces.">
+                                        </figure>
+                                    </div>
+
+                                    <div class="swiper-slide">
+                                        <figure class="image-anime">
+                                            <img src="<?php echo $basePath; ?>images/featured-product/inner-img/cantilever-shade-structures-shadeco-india.webp"
+                                                alt="ShadeCo cantilever shade structure, a stylish and durable tensile canopy providing custom shade for commercial, residential, or public outdoor spaces.">
+                                        </figure>
+                                    </div>
+
+                                                                       
+                                   
+                                </div>
+                                <div class="service-pagination"></div>
+                            </div>
+                        </div>
+                        <!-- Service Single Sidebar End -->
+
+                        <!-- Service Entry Start -->
+                        <div class="service-entry">
+                            <h2 class="text-anime-style-3">Cantilever Shade Structures</h2>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">Transform your outdoor spaces with ShadeCo’s premium cantilever shade structures, designed to blend style, durability, and functionality. As a leading manufacturer and supplier of tensile fabric structures, we specialize in creating custom canopies, shade sails, and tensile structures tailored to your unique needs. Whether you need shade for commercial buildings, residential spaces, or public areas like parks and playgrounds, our expertly crafted solutions deliver unmatched quality and performance.</p>
+                            <h2>Why Choose ShadeCo’s Cantilever Shade Structures?</h2>
+<p>
+  At ShadeCo, we combine years of expertise with cutting-edge technology to design, manufacture, 
+  and install high-quality cantilever shade structures that stand the test of time. Here’s what sets us apart:
+</p>
+<div class="service-entry-list wow fadeInUp" data-wow-delay="1s">
+<ul>
+  <li>Customizable Designs: Choose from a wide range of sizes, shapes, and styles, or let us craft a bespoke design to match your vision.</li>
+  <li>Superior Durability: Our tensile structures are built with weather-resistant, high-tensile materials, ensuring longevity with minimal maintenance.</li>
+  <li>Maximized Space: With fewer support posts, our cantilever designs provide expansive, unobstructed shaded areas—perfect for parking lots, walkways, and open spaces.</li>
+  <li>Versatile Applications: Ideal for commercial properties, residential apartments, gardens, playgrounds, event venues, and more.</li>
+</ul>
+</div>
+<h2>Our Range of Tensile Shade Solutions</h2>
+<p>
+  ShadeCo offers a diverse portfolio of tensile fabric structures, including:
+</p>
+<div class="service-entry-list wow fadeInUp" data-wow-delay="1s">
+<ul>
+  <li>Car Parking Canopies: Protect vehicles with stylish, durable shade solutions.</li>
+  <li>Playground Shade Sails: Create safe, shaded areas for schools and recreational spaces.</li>
+  <li>Entrance and Atrium Canopies: Add elegance and functionality to building entrances and courtyards.</li>
+  <li>Event and Pagoda Tents: Perfect for hospitality, exhibitions, and outdoor events.</li>
+  <li>Industrial and Stadium Structures: Large-scale shade solutions for auditoriums, amphitheaters, and sports facilities.</li>
+</ul>
+</div>
+<p>
+  All our products are manufactured in-house at factory-direct prices, ensuring affordability without compromising quality.
+</p>
+
+<h2>Key Benefits of Cantilever Shade Structures</h2>
+<div class="service-entry-list wow fadeInUp" data-wow-delay="1s">
+<ul>
+  <li>Weather-Resistant Performance: Stay cool and protected, even in extreme heat or harsh weather conditions.</li>
+  <li>High Elasticity and Strength: Our shade structures are engineered for resilience, offering decades of reliable use.</li>
+  <li>Aesthetic Appeal: Sleek, modern designs enhance the look of any space, from retail centers to residential gardens.</li>
+  <li>Eco-Friendly and Low Maintenance: Built to last with minimal upkeep, saving you time and money.</li>
+</ul>
+</div>
+
+<h2>Applications of ShadeCo’s Cantilever Structures</h2>
+<p>
+  Our cantilever shade structures are versatile and adaptable, making them ideal for:
+</p>
+<div class="service-entry-list wow fadeInUp" data-wow-delay="1s">
+<ul>
+  <li>Commercial Spaces: Shopping malls, office complexes, and retail centers.</li>
+  <li>Institutional Settings: Schools, universities, and hospitals.</li>
+  <li>Hospitality and Events: Outdoor weddings, festivals, and exhibitions.</li>
+  <li>Transportation Hubs: Parking lots, walkways, and truck covers.</li>
+  <li>Residential Areas: Gardens, patios, and swimming pool shades.</li>
+</ul>
+  </div>
+<h2>Quality You Can Trust</h2>
+<p>
+  Every cantilever shade structure from ShadeCo undergoes rigorous quality checks at our 
+  state-of-the-art manufacturing facility. From design to installation, we ensure precision and 
+  excellence at every step. Our experienced team works closely with you to deliver solutions 
+  that meet your exact specifications, ensuring a seamless experience from concept to completion.
+</p>
+
+<h2>Get Started with ShadeCo Today!</h2>
+<p>
+  Ready to enhance your space with a custom cantilever shade structure? Contact ShadeCo for expert 
+  consultation and high-quality tensile solutions tailored to your needs. Explore our collection of 
+  canopies, shade sails, and tensile structures, and let us bring your vision to life.  
+  Contact us now for a free quote or to discuss your project requirements!
+</p>
+
+                           
+                            
+                            
+
+                            
+                            <!-- Service Benefit Box End -->
+                        </div>
+                        <!-- Service Entry End -->
+
+                        <!-- <div class="service-benefit-title">
+                            <h2 class="text-anime-style-3">PARTNER WITH SHADECCO FOR INNOVATIVE DESIGN SOLUTIONS</h2>
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">At ShadeCo, our architectural drafting and 3D
+                                modeling services empower you to achieve your project goals. Using advanced software and
+                                a client-focused approach, we deliver models that inspire confidence and drive success.
+                                Contact us today to explore how our tensile structure designs and modeling expertise can
+                                elevate your project.</p>
+                        </div> -->
+
+                        <!-- Our FAQs Section Start -->
+                        <div class="our-faq-section service-faq-section">
+
+                            <div class="section-title">
+                                <h3 class="wow fadeInUp">faq</h3>
+                                <h2 class="text-anime-style-3" data-cursor="-opaque">Frequently asked questions</h2>
+                            </div>
+
+                            <div class="faq-accordion" id="faqaccordion">
+
+                                <div class="accordion-item wow fadeInUp">
+                                    <h2 class="accordion-header" id="heading1">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="true"
+                                            aria-controls="collapse1">
+                                            What types of projects do you specialize in?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse1" class="accordion-collapse collapse" aria-labelledby="heading1"
+                                        data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Our post-construction services gives you peace of mind knowing that we
+                                                are still here for you even after.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.2s">
+                                    <h2 class="accordion-header" id="heading2">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false"
+                                            aria-controls="collapse2">
+                                            How do I start a project with your company?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="heading2"
+                                        data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Our post-construction services gives you peace of mind knowing that we
+                                                are still here for you even after.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.4s">
+                                    <h2 class="accordion-header" id="heading3">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                            data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                                            Do you offer a free, no obligation quotation?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse3" class="accordion-collapse collapse show"
+                                        aria-labelledby="heading3" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Our post-construction services gives you peace of mind knowing that we
+                                                are still here for you even after.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.6s">
+                                    <h2 class="accordion-header" id="heading4">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false"
+                                            aria-controls="collapse4">
+                                            What services do you offer?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="heading4"
+                                        data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Our post-construction services gives you peace of mind knowing that we
+                                                are still here for you even after.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.8s">
+                                    <h2 class="accordion-header" id="heading5">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#collapse5" aria-expanded="false"
+                                            aria-controls="collapse5">
+                                            How do I start a project with your company?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse5" class="accordion-collapse collapse" aria-labelledby="heading5"
+                                        data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Our post-construction services gives you peace of mind knowing that we
+                                                are still here for you even after.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-4">
+                    <!-- Service Sidebar Start -->
+                    <div class="service-sidebar">
+                        <!-- Service Category List Start -->
+                        <div class="service-catagery-list wow fadeInUp">
+                            <h3>our services</h3>
+                            <ul>
+                                <li><a href="#">general contracting</a></li>
+                                <li><a href="#">New Home Construction</a></li>
+                                <li><a href="#">Construction Cleanup</a></li>
+                                <li><a href="#">Design-Build Solutions</a></li>
+                                <li><a href="#">Plumbing, and HVAC</a></li>
+                            </ul>
+                        </div>
+                        <!-- Service Category List End -->
+
+                        <!-- Sidebar CTA Box Start -->
+                        <div class="sidebar-cta-box wow fadeInUp" data-wow-delay="0.25s">
+                            <!-- Sidebar CTA Contact Start -->
+                            <div class="sidebar-cta-content">
+                                <!-- Sidebar CTA Header Start -->
+                                <div class="sidebar-cta-header">
+                                    <div class="icon-box">
+                                        <img src="<?php echo $basePath; ?>images/sidebar-cta-box.svg" alt="">
+                                    </div>
+                                    <p>Let's Start Work Together</p>
+                                </div>
+                                <!-- Sidebar CTA Header End -->
+
+                                <!-- Sidebar CTA Body Start -->
+                                <div class="sidebar-cta-body">
+                                    <h3>+1.809.120.6705</h3>
+                                    <p>info@domain.com</p>
+                                    <p>37 San Juan Lane Graaf Florisstraat 22A,3021 CH</p>
+                                </div>
+                                <!-- Sidebar CTA Body End -->
+                            </div>
+                            <!-- Sidebar CTA Contact End -->
+
+                            <!-- Sidebar CTA Button Start -->
+                            <div class="sidebar-cta-btn">
+                                <a href="contact.html">contact us today</a>
+                            </div>
+                            <!-- Sidebar CTA Button End -->
+                        </div>
+                        <!-- Sidebar CTA Box End -->
+                    </div>
+                    <!-- Service Sidebar End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Page Service Single End -->
